@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="portfolio.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!------------------- navbar------------------- -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#home">ADN</a>
+        <button
+          class="navbar-toggler bg-primary"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo01"
+          aria-controls="navbarTogglerDemo01"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarTogglerDemo01"
+        >
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <a href="resume.pdf" class="btn btn-primary" download
+            ><i class="fa-solid fa-download"></i> Resume</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-------------------------- Hero -------------------->
+
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-7">
+            <h5>Hello, I'm</h5>
+            <h1>Antur Deb Nath</h1>
+            <h3>Software Developer</h3>
+
+            <p>
+              I am a Computer Science and Engineering graduate. I enjoy building
+              web applications and learning new technologies. My interests
+              include Full-Stack Development and Artificial Intelligence.
+            </p>
+
+            <a href="resume.pdf" class="btn btn-primary" download
+              >Download Resume</a
+            >
+            <a href="#contact" class="btn btn-outline-primary"
+              >Contact Me <i class="fa-solid fa-arrow-down"></i
+            ></a>
+
+            <div class="social-links">
+              <a href="https://www.facebook.com/antur.round" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.linkedin.com/in/antur-deb-nath/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://github.com/AnturDN" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+
+            <img src="images/projects.png" class="project-client mt-5 d-none d-md-block" alt="">
+          </div>
+
+          <div class="col-md-5 text-center">
+            <img src="images/profile.png" alt="" class="profile-image" />
+            <img src="images/projects.png" class="project-client mt-4 d-md-none" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--------------About------------------ -->
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <img src="images/about-card.png" alt="" />
+          </div>
+
+          <div class="col-lg-6">
+            <div class="about-content">
+              <span class="section-title">ABOUT ME</span>
+
+              <h2>More than code. <span>I build with purpose.</span></h2>
+
+              <h5>
+                I am a Computer Science and Engineering graduate who enjoys
+                learning and building software applications. My programming
+                journey has helped me explore frontend development, backend
+                development, database management and API development.
+              </h5>
+              <p>
+                I enjoy developing full-stack applications and solving real-world
+                problems through technology. I have experience working with
+                JavaScript, React, PHP, Laravel and MySQL.
+              </p>
+              <p>
+                My career goal is to become a skilled software developer and
+                contribute to useful and meaningful software projects. I also
+                enjoy exploring new technologies and improving my programming
+                skills.
+              </p>
+
+              <div class="about-features">
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h6>Problem Solver</h6>
+                    <p>Focused on building practical solutions.</p>
+                  </div>
+                </div>
+
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h6>Continuous Learner</h6>
+                    <p>Always exploring new technologies.</p>
+                  </div>
+                </div>
+              </div>
+
+              <a href="#contact" class="about-link"
+                >Let's work together <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--------------Skill & Education----  -->
+
+    <section class="skill-section" id="skills">
+      <div class="container">
+        <h2 class="text-center mb-5">Skills & Education</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="skill-card">
+              <h3>Technical Skills</h3>
+              <h6>Expertise</h6>
+              <p>JavaScript - 80%</p>
+              <div
+                class="progress mb-3"
+                role="progressbar"
+                aria-label="JavaScript"
+                aria-valuenow="80"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+
+              <p>PHP & Laravel - 60%</p>
+              <div
+                class="progress mb-3"
+                role="progressbar"
+                aria-label="PHP and Laravel"
+                aria-valuenow="60"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 60%"></div>
+              </div>
+
+              <p>React.JS - 75%</p>
+              <div
+                class="progress mb-3"
+                role="progressbar"
+                aria-label="React.JS"
+                aria-valuenow="75"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 75%"></div>
+              </div>
+
+              <h6 class="mb-3 mt-5">Comfortable</h6>
+
+              <p>HTML - 90%</p>
+              <div
+                class="progress mb-3"
+                role="progressbar"
+                aria-label="HTML"
+                aria-valuenow="90"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+
+              <p>CSS - 85%</p>
+              <div
+                class="progress mb-3"
+                role="progressbar"
+                aria-label="CSS"
+                aria-valuenow="85"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+
+              <p>Bootstrap - 80%</p>
+              <div
+                class="progress mb-3"
+                role="progressbar"
+                aria-label="BootStrap"
+                aria-valuenow="80"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+
+              <p>Tailwind CSS - 85%</p>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Tailwind CSS"
+                aria-valuenow="85"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+
+              <h6>Familiar</h6>
+              <div class="familiar-item">
+                <p class="familiar-icon">Python</p>
+                <p class="familiar-icon">Machine Learning</p>
+                <p class="familiar-icon">Deep Learning</p>
+              </div>
+
+              <h6>Tools</h6>
+              <div class="tool-item">
+                <p class="tool-icon">Git</p>
+                <p class="tool-icon">GitHub</p>
+                <p class="tool-icon">VS Code</p>
+                <p class="tool-icon">Postman</p>
+                <p class="tool-icon">Figma</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="skill-card education-card">
+              <h3>Education</h3>
+              <p class="text-primary">[2022] - [2026]</p>
+              <h5>B.Sc. in Computer Science and Engineering</h5>
+              <h6>Northern University Bangladesh</h6>
+              <p>Department of Computer Science and Engineering</p>
+              <p>CGPA: [3.53]</p>
+              <hr />
+              <h5 style="font-weight: bold" class="text-primary">
+                Continuous Learning
+              </h5>
+              <p>
+                Self learning in AI, Machine Learning, Deep Learning and
+                Software Development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------- Project------------------- -->
+
+    <section class="project-section" id="projects">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span>MY WORK</span>
+          <h2>Projects I've worked on with passion and dedication.</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+              <img src="images/inventory.png" alt="" />
+              <div class="project-info">
+                <small>WEB APPLICATION</small>
+                <h4>Inventory Management System</h4>
+                <p>
+                  A web based system to manage products, stock and inventory
+                  operations.
+                </p>
+
+                <div class="project-tags">
+                  <span>React</span>
+                  <span>Laravel</span>
+                  <span>MySQL</span>
+                </div>
+                <a href="inventory-details.html"
+                  >Project Details <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+              <img src="images/the-daily-card.png" alt="" />
+              <div class="project-info">
+                <small>AI NEWS PLATFORM</small>
+                <h4>The Daily</h4>
+                <p>
+                  An AI powered news platform that provides an organized news
+                  reading experience.
+                </p>
+
+                <div class="project-tags">
+                  <span>React</span>
+                  <span>Vite</span>
+                  <span>PWA</span>
+                </div>
+                <a href="daily-details.html"
+                  >Project Details <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+              <img src="images/file-sketch.png" alt="" />
+
+              <div class="project-info">
+                <small>VS CODE EXTENSION</small>
+                <h4>FileSketch</h4>
+                <p>
+                  A file specific infinite whiteboard for notes, architecture
+                  sketches and flowcharts.
+                </p>
+
+                <div class="project-tags">
+                  <span>JavaScript</span>
+                  <span>VS Code API</span>
+                </div>
+                <a href="filesketch-details.html"
+                  >Project Details <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-center mt-5">
+          Want to see more?
+          <a href="https://github.com/AnturDN" target="_blank"
+            >Explore my GitHub <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ------------------Contact---------------- -->
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <span class="contact-title">LET'S CONNECT</span>
+            <h2>Have an idea? <span>Let's make it happen.</span></h2>
+
+            <p class="contact-description">
+              I'm always open to discussing product ideas, new opportunities or
+              the next hard problem. Drop me a message and I'll get back to you.
+            </p>
+
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div>
+                  <small>EMAIL</small>
+                  <p>anturdebnath.dev@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                  <small>PHONE</small>
+                  <p>01770125058</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div>
+                  <small>WHATSAPP</small>
+                  <p>Message me directly</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <small>LOCATION</small>
+                  <p>Bangladesh</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <span>Follow along</span>
+              <a href="https://github.com/AnturDN" target="_blank"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/antur-deb-nath/"
+                target="_blank"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+              <a href="https://www.facebook.com/antur.round" target="_blank"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-form-card">
+              <h3>Send me a message</h3>
+
+              <form
+                action="https://formsubmit.co/anturdebnath.dev@gmail.com"
+                method="POST"
+              >
+                <div class="mb-3">
+                  <label for="name" class="form-label">Your Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input
+                    class="form-control"
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@gmail.com"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="subject"
+                    name="subject"
+                    placeholder="What's this about?"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea
+                    name="message"
+                    id="message"
+                    class="form-control"
+                    rows="5"
+                    placeholder="Tell me about your idea..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn send-btn">
+                  Send Message <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="form-note">
+                  Thank you for reaching out. I'll get back to you soon.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------Footer---------------- -->
+
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row g-4 footer-main">
+          <div class="col-lg-4 col-md-6">
+            <a href="#home" class="footer-logo">ADN</a>
+            <p class="footer-description">
+              Building practical digital solutions, one clean commit at a time.
+            </p>
+
+            <p class="footer-copyright">
+              &copy; 2026 Antur Deb Nath. All rights reserved.
+            </p>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h5>Navigation</h5>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h5>Get in touch</h5>
+
+            <ul class="footer-links">
+              <li>
+                <a href="mailto:anturdebnath.dev@gmail.com"
+                  >anturdebnath.dev@gmail.com</a
+                >
+              </li>
+              <li><a href="tel:01770125058">01770125058</a></li>
+              <li>Bangladesh</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h5>Find me online</h5>
+            <p class="footer-description">Let's stay connected</p>
+
+            <div class="footer-social">
+              <a href="https://github.com/AnturDN" target="_blank"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/antur-deb-nath/"
+                target="_blank"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+              <a href="https://www.facebook.com/antur.round" target="_blank"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>Designed with intention. Built with care.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
